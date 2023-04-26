@@ -1,2 +1,2 @@
-[Home](home)
-[Start](getting-started)
+* [Home](home)
+* [Start](getting-started)
